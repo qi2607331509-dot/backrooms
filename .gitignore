@@ -1,0 +1,17 @@
+*.bmp
+build/
+build_cmake/
+shots/
+shots_dbg/
+*vc140.pdb
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.log
+build_log*.txt
+_liveshot*.ps1
+_patch*.py
+_t.cpp
+_t.exe
+work/
